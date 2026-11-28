@@ -1,0 +1,7 @@
+.build/
+.gradle/
+.idea/
+**/build/
+local.properties
+*.idsig
+/GravityDesk.apk
